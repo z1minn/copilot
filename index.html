@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>예술적인 포트폴리오</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Nanum+Brush+Script&display=swap');
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Nanum Brush Script', cursive;
+      background: linear-gradient(135deg, #f5e1ff 0%, #b2f7ef 100%);
+      color: #222;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem 1.2rem 1rem;
+      background: linear-gradient(120deg, #ff8cc6 60%, #7afcff 100%);
+      border-bottom-left-radius: 80px 40px;
+      border-bottom-right-radius: 130px 50px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3rem;
+      color: #4f1c85;
+      margin-bottom: 0.2em;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 10px #fff7;
+    }
+    header p {
+      font-size: 1.4rem;
+      color: #333;
+      font-weight: 600;
+      margin-top: 0.6em;
+    }
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: rgba(255,255,255,0.85);
+      border-radius: 32px;
+      box-shadow: 0 8px 32px rgba(136, 90, 219, 0.15);
+      padding: 2.5em 2em 2em 2em;
+      position: relative;
+    }
+    section::before {
+      content: "";
+      position: absolute;
+      top: -30px; left: -30px;
+      width: 120px; height: 120px;
+      background: radial-gradient(circle at 30% 40%, #ffb4b4 60%, transparent 100%);
+      z-index: 0;
+      opacity: 0.4;
+      border-radius: 50%;
+    }
+    section::after {
+      content: "";
+      position: absolute;
+      bottom: -30px; right: -30px;
+      width: 120px; height: 120px;
+      background: radial-gradient(circle at 70% 60%, #b6fcd5 80%, transparent 100%);
+      z-index: 0;
+      opacity: 0.4;
+      border-radius: 50%;
+    }
+    h2 {
+      font-size: 2rem;
+      color: #4951b5;
+      margin-bottom: 1em;
+      font-family: 'Orbitron', sans-serif;
+      letter-spacing: 1px;
+      position: relative;
+      z-index: 1;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      position: relative;
+      z-index: 1;
+    }
+    li {
+      background: linear-gradient(90deg, #f7d6ff 80%, #d0faff 100%);
+      margin-bottom: 1.1em;
+      padding: 1em 1.3em;
+      border-radius: 18px;
+      box-shadow: 0 2px 8px rgba(155, 70, 255, 0.09);
+      font-size: 1.2rem;
+    }
+    .category-icon {
+      font-size: 1.5rem;
+      margin-right: 0.6em;
+      vertical-align: middle;
+      filter: drop-shadow(0 2px 3px #b2f7ef88);
+    }
+    .contact {
+      display: flex;
+      justify-content: center;
+      gap: 1.5em;
+      margin-top: 2.5em;
+      position: relative;
+      z-index: 1;
+    }
+    .contact a {
+      color: #8a3ffc;
+      font-weight: bold;
+      font-size: 1.1em;
+      text-decoration: none;
+      border-bottom: 2px dashed #8a3ffc;
+      padding-bottom: 0.1em;
+      transition: color 0.2s, border-bottom-color 0.2s;
+    }
+    .contact a:hover {
+      color: #ff49a1;
+      border-bottom-color: #ff49a1;
+    }
+    footer {
+      text-align: center;
+      margin-top: 2em;
+      color: #666;
+      font-size: 1em;
+      padding-bottom: 2em;
+    }
+    @media (max-width: 600px) {
+      section {
+        padding: 1.2em 0.6em 1em 0.6em;
+      }
+      header h1 {
+        font-size: 2.1rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+      }
+      ul li {
+        font-size: 1em;
+        padding: 0.7em 0.7em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>색다른 나의 포트폴리오</h1>
+    <p>예술적 감성으로 채운 경력과 자격, 그리고 나의 이야기</p>
+  </header>
+
+  <section>
+    <h2><span class="category-icon">🏆</span>수상 경력</h2>
+    <ul>
+      <li>2024 대한민국 창의력 대회 - 대상</li>
+      <li>2023 글로벌 디자인 어워드 - 금상</li>
+      <li>2021 청년 예술인 페스티벌 - 우수상</li>
+    </ul>
+  </section>
+  
+  <section>
+    <h2><span class="category-icon">📜</span>자격증</h2>
+    <ul>
+      <li>2022 그래픽디자인 전문가(GD) 자격증</li>
+      <li>2021 웹퍼블리셔 2급</li>
+      <li>2020 컴퓨터활용능력 1급</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="category-icon">🎨</span>주요 프로젝트</h2>
+    <ul>
+      <li>아트&컬러풀: 예술적 인터랙티브 웹 전시관 제작<br>
+        <span style="color:#4951b5;font-size:0.98em;">(2024, Frontend/Design)</span>
+      </li>
+      <li>나만의 폰트 제작 프로젝트<br>
+        <span style="color:#4951b5;font-size:0.98em;">(2023, Typography/Branding)</span>
+      </li>
+      <li>청년 창작자 온라인 커뮤니티 구축<br>
+        <span style="color:#4951b5;font-size:0.98em;">(2022, UI/UX/기획)</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="category-icon">📬</span>Contact</h2>
+    <div class="contact">
+      <a href="mailto:artist@example.com">이메일</a>
+      <a href="https://instagram.com/example" target="_blank">인스타그램</a>
+      <a href="https://linkedin.com/in/example" target="_blank">링크드인</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 예술적 포트폴리오. All rights reserved.
+  </footer>
+</body>
+</html>
